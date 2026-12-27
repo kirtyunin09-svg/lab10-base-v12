@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Время отклика сервера | Промисы (базовый уровень)</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <main class="container">
+        <h1 class="container__title">Получение времени отклика сервера</h1>
+        <p class="container__subtitle">Вариант 12 — базовый уровень</p>
+
+        <section class="panel">
+            <h2 class="panel__title">1. Цепочка промисов (then / catch / finally)</h2>
+            <button class="btn" id="btn-chain">Измерить отклик сервера</button>
+            <div class="output" id="output-chain"></div>
+        </section>
+
+        <section class="panel">
+            <h2 class="panel__title">2. async / await с try / catch</h2>
+            <button class="btn" id="btn-async">Измерить через async/await</button>
+            <div class="output" id="output-async"></div>
+        </section>
+    </main>
+    <script src="js/main.js"></script>
+</body>
+</html>
